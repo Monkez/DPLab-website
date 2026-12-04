@@ -1,7 +1,9 @@
 # Camera màu hay đơn sắc: chọn theo lỗi cần phát hiện
 
 - Ngày biên tập: 27/11/2026, khung 10:00 giờ Việt Nam.
-- Trạng thái: đã lưu nháp CMS, chưa xuất bản.
+- Trạng thái: đã xuất bản qua API có quyền `articles.manage` sau khi rà nháp desktop/mobile ngày 04/12/2026.
+- Ngày xuất bản: `2026-12-04T03:10:27.899Z`.
+- URL: https://dtpt.shop/tin-tuc/camera-mau-hay-don-sac-chon-theo-loi-can-phat-hien
 - CMS ID: `NEWS-1795748889531`.
 - Slug: `camera-mau-hay-don-sac-chon-theo-loi-can-phat-hien`.
 - Chuyên mục: Tư vấn đầu tư
@@ -16,11 +18,11 @@
 - Hình xen kẽ: source `docs/editorial/assets/2026-11-27-mono-bayer.svg`, DTPT Techs tự dựng. Sơ đồ bốn photosite và ví dụ Bayer RGGB, không phải ảnh cảm biến, ảnh kiểm tra mẫu hoặc phép đo. Không suy rộng mọi công nghệ camera màu đều dùng Bayer.
 - Phạm vi: quyết định camera area-scan mono hoặc Bayer màu theo đặc trưng lỗi và chi phí triển khai. Đã đọc bài tổng quan NEWS-003, đối chiếu 29 bài, không có nháp/bài ngày 27/11. Không trùng bài lens/FOV, GigE/USB3 hoặc phơi sáng/nhòe; không sao chép nội dung dptech.shop.
 - Kiểm tra nội dung: 976 từ trước phần đọc thêm/nguồn cuối, gồm heading và chú thích sơ đồ (943 từ phần văn bản, 33 từ chú thích); SEO title 51 ký tự, description 149 ký tự. Đã tự biên tập về câu hỏi trung tâm, phạm vi Bayer, nguyên lý và giới hạn kết luận, chi phí tích hợp, phép thử mẫu và an toàn. Không đưa benchmark, giá hoặc ưu thế định lượng chưa đo.
-- Ba test renderer đạt ngày 27/11. Đã xem trực tiếp ảnh catalogue và bản PNG sơ đồ 720 × 690; không cắt chữ hoặc gán hình là kết quả thử. Ngày 30/11 kiểm tra lại: cover WebP HTTP 200 (31.888 byte), sơ đồ WebP CMS HTTP 200 (35.258 byte), hai bài nội bộ HTTP 200 và title phù hợp.
-- Ngày 30/11 đã đăng nhập và mở đúng nháp bằng trình duyệt tích hợp. DOM renderer xác nhận năm mục chính, bốn mục checklist, một ảnh 720 × 690 đúng alt/chú thích, không lộ Markdown. Vùng preview desktop rộng 747 px; mobile rộng 317 px ở viewport 390 px; cả hai không tràn ngang. Chưa hoàn tất kiểm tra trực quan: mọi lần chụp giao diện đều trả lỗi không chụp được ảnh, kể cả thử hiển thị trình duyệt. Đã đóng trình sửa bằng Hủy, khôi phục viewport/chế độ hiển thị và giữ nguyên nháp; chưa xuất bản.
-- Ngày 27/11, API đã xác nhận đúng một nháp `NEWS-1795748889531`, nội dung khớp hồ sơ, `publishedAt` rỗng; hash của 29 bài trước giữ nguyên. Nháp không có trong API public hoặc sitemap, URL dự kiến trả HTML chung; không coi HTTP 200 này là đã xuất bản. Ngày 30/11 xác nhận lại các trường của nháp và nội dung vẫn khớp bản đã chuẩn bị, chưa có bài đăng trong ngày; không ghi nội dung lên CMS trong lượt kiểm tra này.
-- Giữ nguyên ID/slug và media đã upload, không tạo thêm nháp hoặc upload lại hình. Khi chụp giao diện hoạt động trở lại: hoàn tất rà trực quan nháp CMS và ảnh ở desktop/mobile, xuất bản đúng nháp này với ngày thực tế nếu đạt, rồi kiểm tra API public, URL/ảnh, canonical, metadata sau cache và sitemap. Quyền `articles.manage` đã xác minh lại ngày 30/11; không cần người dùng phê duyệt lại nội dung xuất bản.
-- Payload, baseline hash, validation chuẩn bị, PNG trung gian tại `work/editorial-20261127/` ngoài Git, không lưu credential. Source SVG duy trì trong docs; hình public lưu PostgreSQL `article_media`. Chỉ thêm tài liệu/asset biên tập, không đổi mã ứng dụng, seed hoặc catalogue nên không cần full build ứng dụng.
+- Ba test renderer đạt ngày 27/11. Đã xem trực tiếp ảnh catalogue và bản PNG sơ đồ 720 × 690; không cắt chữ hoặc gán hình là kết quả thử. Ngày 04/12 kiểm tra lại: cover WebP HTTP 200 (31.888 byte), sơ đồ WebP CMS HTTP 200 (35.258 byte), hai bài nội bộ HTTP 200 và title phù hợp.
+- Ngày 04/12 đã hoàn tất rà trực quan nháp CMS và public qua Chrome ở desktop/mobile 390 px bằng screenshot/DOM: năm mục chính, bốn mục checklist, ảnh/alt/chú thích đúng, không lộ Markdown hoặc tràn ngang. Cover tải đủ 1349 × 1307, hiển thị đủ camera; sơ đồ 720 × 690 rõ bố cục RGGB/mono. Đã đóng trình sửa bằng Hủy và chỉ thay trạng thái/ngày qua API sau khi kiểm tra; viewport được khôi phục.
+- Tiếp tục đúng nháp `NEWS-1795748889531` tạo ngày 27/11, giữ ID/slug/media và toàn bộ nội dung. Trước xuất bản ngày 04/12 đã xác nhận quyền `articles.manage`, nội dung khớp hồ sơ và chưa có bài đăng trong ngày. API public sau đăng có đúng một bài theo slug, khớp payload duyệt; baseline mới xác nhận hash của 29 bài khác giữ nguyên.
+- Mục Tin tức có một thẻ bài và điều hướng đúng URL. Bài, hai ảnh và hai bài nội bộ HTTP 200. HTML server sau cache đúng SEO title/description, Open Graph/ảnh và robots cho lập chỉ mục; canonical hiện hành `https://dtpt.shop`. Article schema đúng headline, description, ảnh, ngày và URL; sitemap có đúng một URL. Tất cả đạt ở lần kiểm tra khoảng 125 giây sau xuất bản. URL tham khảo hiển thị dạng văn bản để sao chép theo renderer hiện hành.
+- Bằng chứng `draft-desktop.jpg`, `draft-mobile-diagram.jpg`, `draft-mobile-checklist.jpg`, `published-desktop.jpg`, `published-mobile.jpg`, `published-mobile-diagram.jpg` tại thư mục proof 04/12 ngoài Git. Payload/baseline/validation mới tại `work/editorial-20261204/`; dữ liệu chuẩn bị và PNG gốc tại `work/editorial-20261127/`, không lưu credential. Source SVG duy trì trong docs; hình public lưu PostgreSQL `article_media`. Không đổi mã ứng dụng, seed hoặc catalogue nên không cần full build ứng dụng.
 
 ## Nội dung CMS
 
