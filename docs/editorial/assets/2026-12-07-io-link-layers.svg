@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="880" viewBox="0 0 720 880" role="img" aria-labelledby="title desc">
+  <title id="title">Bốn nhóm hồ sơ cần đối chiếu khi chọn IO-Link master</title>
+  <desc id="desc">Đặc tả và trạng thái tài liệu; mã thiết bị và firmware; IODD cùng công cụ; mapping và khôi phục đã kiểm thử. Đây là sơ đồ biên tập, không phải cấu hình thiết bị hoặc chứng nhận.</desc>
+  <rect width="720" height="880" fill="#f4f7fa"/>
+  <g font-family="Arial, sans-serif" fill="#17314b">
+    <text x="32" y="43" font-size="20" font-weight="700">DTPT TECHS · SƠ ĐỒ BIÊN TẬP</text>
+    <text x="32" y="91" font-size="31" font-weight="700">CHỐT HỒ SƠ TRƯỚC KHI MUA</text>
+    <text x="32" y="129" font-size="24">IO-Link: đối chiếu bốn nhóm riêng</text>
+    <rect x="28" y="158" width="664" height="129" rx="16" fill="#fff0d3" stroke="#b99146" stroke-width="2"/>
+    <text x="52" y="199" font-size="29" font-weight="700">1. Đặc tả</text>
+    <text x="52" y="240" font-size="25">Phiên bản tài liệu + trạng thái Release/Review</text>
+    <text x="52" y="272" font-size="23">Tên bộ tài liệu không thay cho mã hàng.</text>
+    <rect x="28" y="306" width="664" height="129" rx="16" fill="#e2edf9" stroke="#5e83ac" stroke-width="2"/>
+    <text x="52" y="347" font-size="29" font-weight="700">2. Thiết bị</text>
+    <text x="52" y="388" font-size="25">Mã master/cảm biến + hardware/firmware</text>
+    <text x="52" y="420" font-size="23">Chốt chức năng trong cấu hình được giao.</text>
+    <rect x="28" y="454" width="664" height="129" rx="16" fill="#e2f2e9" stroke="#548b70" stroke-width="2"/>
+    <text x="52" y="495" font-size="29" font-weight="700">3. IODD và công cụ</text>
+    <text x="52" y="536" font-size="25">Đúng định danh, revision và công cụ hỗ trợ</text>
+    <text x="52" y="568" font-size="23">Tệp mô tả thiết bị phải khớp thiết bị thực tế.</text>
+    <rect x="28" y="602" width="664" height="129" rx="16" fill="#eee8f8" stroke="#8976a6" stroke-width="2"/>
+    <text x="52" y="643" font-size="29" font-weight="700">4. Vận hành</text>
+    <text x="52" y="684" font-size="25">Mapping, chẩn đoán và khôi phục đã thử</text>
+    <text x="52" y="716" font-size="23">Lưu bộ cấu hình và tiêu chí nghiệm thu.</text>
+    <text x="32" y="785" font-size="23">Minh họa đọc hồ sơ, không phải sơ đồ đấu nối.</text>
+    <text x="32" y="819" font-size="23">Không thể hiện sản phẩm hay cấu hình đã chứng nhận.</text>
+    <text x="32" y="855" font-size="20">Đối chiếu nguồn: 07/12/2026 · DTPT Techs</text>
+  </g>
+</svg>
