@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="760" viewBox="0 0 720 760" role="img" aria-labelledby="title desc">
+  <title id="title">Điện trở kết thúc tại hai đầu vật lý của tuyến RS-485 hai dây</title>
+  <desc id="desc">Một cặp tín hiệu chạy liên tục từ trái sang phải. Hai điện trở RT mắc ngang cặp tín hiệu ở hai đầu. Ba nút nối bằng nhánh ngắn; master được minh họa ở giữa tuyến. Không vẽ common, shield, nguồn hoặc sơ đồ chân thiết bị.</desc>
+  <rect width="720" height="760" fill="#f3f7fb"/>
+  <g font-family="Arial, sans-serif" fill="#18364f">
+    <text x="30" y="42" font-size="20" font-weight="700">DTPT TECHS · MINH HỌA NGUYÊN LÝ</text>
+    <text x="30" y="92" font-size="31" font-weight="700">RS-485 HAI DÂY, MỘT TUYẾN</text>
+    <text x="30" y="132" font-size="25">Điện trở đặt theo đầu cáp vật lý</text>
+    <rect x="24" y="164" width="672" height="326" rx="16" fill="#ffffff" stroke="#b3c7d9" stroke-width="2"/>
+    <text x="49" y="202" font-size="24" font-weight="700">Đầu cáp 1</text>
+    <text x="538" y="202" font-size="24" font-weight="700">Đầu cáp 2</text>
+    <path d="M80 258 H640" fill="none" stroke="#086ad8" stroke-width="5"/>
+    <path d="M80 318 H640" fill="none" stroke="#e27d29" stroke-width="5"/>
+    <path d="M80 258 V271 M80 305 V318 M640 258 V271 M640 305 V318" fill="none" stroke="#18364f" stroke-width="3"/>
+    <rect x="70" y="271" width="20" height="34" fill="#edf3fa" stroke="#18364f" stroke-width="3"/>
+    <rect x="630" y="271" width="20" height="34" fill="#edf3fa" stroke="#18364f" stroke-width="3"/>
+    <text x="103" y="297" font-size="25" font-weight="700">Rₜ</text>
+    <text x="586" y="297" font-size="25" font-weight="700">Rₜ</text>
+    <path d="M194 258 V384 M218 318 V384 M348 258 V384 M372 318 V384 M502 258 V384 M526 318 V384" fill="none" stroke="#71869a" stroke-width="3"/>
+    <circle cx="194" cy="258" r="5" fill="#086ad8"/><circle cx="218" cy="318" r="5" fill="#e27d29"/>
+    <circle cx="348" cy="258" r="5" fill="#086ad8"/><circle cx="372" cy="318" r="5" fill="#e27d29"/>
+    <circle cx="502" cy="258" r="5" fill="#086ad8"/><circle cx="526" cy="318" r="5" fill="#e27d29"/>
+    <rect x="148" y="384" width="116" height="63" rx="9" fill="#e2edf9" stroke="#6e95bd" stroke-width="2"/>
+    <rect x="302" y="384" width="116" height="63" rx="9" fill="#e0f0e9" stroke="#6c9a84" stroke-width="2"/>
+    <rect x="456" y="384" width="116" height="63" rx="9" fill="#e2edf9" stroke="#6e95bd" stroke-width="2"/>
+    <text x="171" y="423" font-size="24">Nút 1</text>
+    <text x="318" y="423" font-size="24">Master</text>
+    <text x="479" y="423" font-size="24">Nút 2</text>
+    <text x="171" y="474" font-size="22">Nhánh nối ngắn · không theo tỷ lệ</text>
+    <rect x="24" y="514" width="672" height="98" rx="14" fill="#fff0d4" stroke="#bd985c" stroke-width="2"/>
+    <text x="43" y="552" font-size="25" font-weight="700">Rₜ khớp trở kháng đặc tính của cáp</text>
+    <text x="43" y="590" font-size="24">Thường 120 Ω với tuyến cáp 120 Ω phù hợp.</text>
+    <text x="30" y="651" font-size="23">Master ở giữa không phải đầu kết thúc tuyến.</text>
+    <text x="30" y="686" font-size="23">Chỉ vẽ cặp tín hiệu; lược bỏ common/shield/nguồn.</text>
+    <text x="30" y="727" font-size="21">Không phải sơ đồ chân hoặc hướng dẫn đấu nối thiết bị.</text>
+  </g>
+</svg>
